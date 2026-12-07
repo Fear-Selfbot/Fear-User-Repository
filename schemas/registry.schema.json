@@ -1,0 +1,65 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Fear-Selfbot/Fear-User-Repository/blob/main/schemas/registry.schema.json",
+  "title": "Fear User Repository Registry",
+  "description": "Schema for the FUR package registry.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "modules"],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "modules": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/module"
+      }
+    }
+  },
+  "$defs": {
+    "semver": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "module": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["latest", "versions"],
+      "properties": {
+        "latest": {
+          "$ref": "#/$defs/semver"
+        },
+        "versions": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "$ref": "#/$defs/semver"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/version"
+          }
+        }
+      }
+    },
+    "version": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["archive", "sha256"],
+      "properties": {
+        "archive": {
+          "type": "string",
+          "pattern": "^modules/[a-z0-9]+(?:-[a-z0-9]+)*/[0-9]+\\.[0-9]+\\.[0-9]+\\.zip$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    }
+  }
+}
