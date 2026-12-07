@@ -1,4 +1,14 @@
 {
   "schema_version": 1,
-  "modules": {}
+  "modules": {
+    "example": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "archive": "modules/example/1.0.0.zip",
+          "sha256": "REPLACE_WITH_SHA256"
+        }
+      }
+    }
+  }
 }
