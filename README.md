@@ -1,4 +1,3 @@
-
 # Fear User Repository (FUR)
 
 **The community module repository for FearClient.**
@@ -16,6 +15,14 @@ It provides a standardized package format, version history, integrity verificati
 - **Compatibility metadata:** Modules declare their supported FearClient versions.
 - **Open source:** Module source code and metadata are available for review.
 
+## Creating a Module
+
+New modules should be created from the official [Fear Module Template](https://github.com/Fear-Selfbot/Fear-Module-Template).
+
+Click **Use this template** on GitHub to create your own module repository. The template includes the SDK dependency, module manifest, example command, and project structure.
+
+Once your module is ready, follow the publishing instructions in [CONTRIBUTING.md](CONTRIBUTING.md) to submit it to FUR.
+
 ## Repository Structure
 
 ```text
@@ -26,7 +33,6 @@ Fear-User-Repository/
 ├── modules/
 │   └── example-module/
 │       └── 1.0.0.zip
-├── templates/
 ├── scripts/
 ├── .github/
 ├── registry.json
@@ -38,18 +44,17 @@ Fear-User-Repository/
 
 ## Module Format
 
-Every module archive must contain a `fear-module.json` manifest, a `requirements.lock` dependency lock file, and its declared entrypoint.
+Every module archive must contain a `fear-module.json` manifest, a `uv.lock` dependency lock file, and its declared entrypoint.
 
 Example:
 
 ```text
 example-module/
 ├── fear-module.json
-├── requirements.lock
+├── uv.lock
 ├── main.py
-└── src/
-    ├── handlers.py
-    └── utils.py
+└── handlers/
+    └── example.py
 ```
 
 ### Manifest
@@ -87,7 +92,7 @@ Each module uses an isolated dependency directory.
 
 This prevents dependency conflicts between modules and avoids modifying the global FearClient environment.
 
-Dependencies must be pinned and locked in `requirements.lock`.
+Dependencies are managed and locked with uv. The `uv.lock` file records the resolved dependency versions.
 
 ## Publishing Modules
 
@@ -95,7 +100,7 @@ Contributions are accepted through Pull Requests.
 
 To publish a module:
 
-1. Fork the repository.
+1. Create your module using the [Fear Module Template](https://github.com/Fear-Selfbot/Fear-Module-Template).
 2. Prepare your module and its manifest.
 3. Build the ZIP archive.
 4. Calculate its SHA-256 checksum.
