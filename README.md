@@ -108,7 +108,7 @@ To publish a module:
 6. Update `registry.json`.
 7. Submit a Pull Request.
 
-All submissions must pass automated validation and review.
+All submissions are subject to validation and maintainer review.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed requirements.
 
