@@ -19,11 +19,15 @@
       }
     },
     "roleplay": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "archive": "modules/roleplay/0.1.0.zip",
           "sha256": "67a9b40ea625d729d8f832caa151adea6a1d1ef9ae6c18e0fa705b0ad073f797"
+        },
+        "0.1.1": {
+          "archive": "modules/roleplay/0.1.1.zip",
+          "sha256": "1613459bba3d656da8b92ac466cc3561553d04680933be111aed5e5e3bb59a75"
         }
       }
     }
