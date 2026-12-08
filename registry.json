@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "modules": {
-    "example": {
-      "latest": "1.0.0",
+    "music-searcher": {
+      "latest": "0.0.1",
       "versions": {
-        "1.0.0": {
-          "archive": "modules/example/1.0.0.zip",
-          "sha256": "REPLACE_WITH_SHA256"
+        "0.0.1": {
+          "archive": "modules/music-searcher/0.0.1.zip",
+          "sha256": "e72f28c2fed9bfbcf25addfb35313daf2b45ff8fea484c4fab33b5430f068fd5"
         }
       }
     }
