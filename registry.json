@@ -2,11 +2,15 @@
   "schema_version": 1,
   "modules": {
     "music-searcher": {
-      "latest": "0.0.1",
+      "latest": "0.1.0",
       "versions": {
         "0.0.1": {
           "archive": "modules/music-searcher/0.0.1.zip",
           "sha256": "e72f28c2fed9bfbcf25addfb35313daf2b45ff8fea484c4fab33b5430f068fd5"
+        },
+        "0.1.0": {
+          "archive": "modules/music-searcher/0.1.0.zip",
+          "sha256": "f63d80ea985bd9f10b1454e692eed118157006211a4b5e7ab3e6c9eea61cf11e"
         }
       }
     }
