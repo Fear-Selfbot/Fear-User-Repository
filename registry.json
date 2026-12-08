@@ -2,12 +2,8 @@
   "schema_version": 1,
   "modules": {
     "music-searcher": {
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": {
-        "0.0.1": {
-          "archive": "modules/music-searcher/0.0.1.zip",
-          "sha256": "e72f28c2fed9bfbcf25addfb35313daf2b45ff8fea484c4fab33b5430f068fd5"
-        },
         "0.1.0": {
           "archive": "modules/music-searcher/0.1.0.zip",
           "sha256": "f63d80ea985bd9f10b1454e692eed118157006211a4b5e7ab3e6c9eea61cf11e"
@@ -15,6 +11,10 @@
         "1.0.0": {
           "archive": "modules/music-searcher/1.0.0.zip",
           "sha256": "3d73252e14158ce6d2aebc3004f4a9d9c923acb1be9963eba980745b308e62b6"
+        },
+        "1.0.1": {
+          "archive": "modules/music-searcher/1.0.1.zip",
+          "sha256": "313ffb305740f60e862e8253949fb3f83e0bb936b0256f3274aa772ead4e123c"
         }
       }
     }
