@@ -17,6 +17,15 @@
           "sha256": "bffc6ada50dd3fe3525acec4907536bfa9def4a8ea9ba7e25c91ba8e7ac30018"
         }
       }
+    },
+    "roleplay": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "archive": "modules/roleplay/0.1.0.zip",
+          "sha256": "67a9b40ea625d729d8f832caa151adea6a1d1ef9ae6c18e0fa705b0ad073f797"
+        }
+      }
     }
   }
 }
