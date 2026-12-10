@@ -30,6 +30,15 @@
           "sha256": "1613459bba3d656da8b92ac466cc3561553d04680933be111aed5e5e3bb59a75"
         }
       }
+    },
+    "translation": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "archive": "modules/translation/1.0.0.zip",
+          "sha256": "746bfff5dd5f34d798fc5777341b11f72db242a422aab31273cd3683ded94475"
+        }
+      }
     }
   }
 }
