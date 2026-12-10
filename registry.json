@@ -32,11 +32,15 @@
       }
     },
     "translation": {
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": {
         "1.0.0": {
           "archive": "modules/translation/1.0.0.zip",
           "sha256": "746bfff5dd5f34d798fc5777341b11f72db242a422aab31273cd3683ded94475"
+        },
+        "1.0.1": {
+          "archive": "modules/translation/1.0.1.zip",
+          "sha256": "cb611f7212bfe2b0cad8d5617f7d48be0a36dbd4c7b9db78eb6a06fc7c035e2c"
         }
       }
     }
